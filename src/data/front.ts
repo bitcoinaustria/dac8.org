@@ -43,8 +43,10 @@ interface Case {
   country: string
   date: string
   forum: string
+  // The forum's own website, linked from its name.
+  forumHref?: string
   text: Segment[]
-  link?: { text: string; href: string }
+  link?: { text: string; href: string; hreflang?: string }
 }
 
 export interface Challenge {
@@ -125,6 +127,55 @@ export const challenges: Challenge[] = [
       text: [
         "A complaint by lawyer Dr Oliver Völkel, at Bitcoin Austria’s initiative. Our aim is the Court of Justice of the EU.",
       ],
+    },
+  },
+]
+
+// Positions without a case: associations in countries where nothing is
+// filed yet that have published a stance on DAC8 and want to be named. They
+// get a tile after the cases but no pin and no colour on the map, so the map
+// still shows only where a case is pending. Summarise the published paper
+// itself, name who signs it, and never present it as the campaign's own
+// position or as part of our proceedings.
+export interface Position {
+  // ISO 3166 two-letter code, beside the position in the list.
+  code: string
+  // Month the paper was published, for the order of the tiles.
+  published: string
+  de: Case
+  en: Case
+}
+
+export const positions: Position[] = [
+  {
+    code: "DE",
+    published: "2026-12",
+    de: {
+      country: "Deutschland",
+      date: "Dezember 2026",
+      forum: "Bitcoin Bundesverband",
+      forumHref: "https://bitcoin-bundesverband.de/",
+      text: [
+        "Der Verband hält DAC8 so für unverhältnismäßig und fordert sieben Änderungen, etwa keine Meldung unter 1.000 € im Jahr.",
+      ],
+      link: {
+        text: "Zum Positionspapier",
+        href: "https://doi.org/10.5281/zenodo.24848445",
+      },
+    },
+    en: {
+      country: "Germany",
+      date: "December 2026",
+      forum: "Bitcoin Bundesverband",
+      forumHref: "https://bitcoin-bundesverband.de/",
+      text: [
+        "The association finds DAC8 disproportionate as it stands and calls for seven changes, such as no report below 1,000 euros a year.",
+      ],
+      link: {
+        text: "The position paper (in German)",
+        href: "https://doi.org/10.5281/zenodo.24848445",
+        hreflang: "de",
+      },
     },
   },
 ]

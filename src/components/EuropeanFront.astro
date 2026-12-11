@@ -1,5 +1,5 @@
 ---
-import { challenges, memberStates } from "@/data/front"
+import { challenges, memberStates, positions } from "@/data/front"
 import type { Language } from "@/lib/i18n"
 import { svgMapEqualArea } from "@/lib/svg-map"
 
@@ -10,7 +10,9 @@ import { svgMapEqualArea } from "@/lib/svg-map"
 // member states grey, countries with a case red and lifted off the map,
 // each with a pin and its name. Pointing at a country or a tile lights up both and shows
 // the month the case began; a click on the map jumps to the tile. The subtitle names
-// the countries while there are few and counts them after.
+// the countries while there are few and counts them after. Associations that
+// have published a position but filed no case follow the cases as quieter
+// tiles, with no pin on the map.
 interface Props {
   language: Language
 }
@@ -47,6 +49,14 @@ const cases = [...challenges]
       y: Math.round(y),
     }
   })
+
+const stances = [...positions]
+  .sort((a, b) => a.published.localeCompare(b.published))
+  .map((item) => ({
+    ...item[language],
+    code: item.code,
+    anchor: `position-${item.code.toLowerCase()}`,
+  }))
 
 const list = (countries: string[]) =>
   new Intl.ListFormat(language, { type: "conjunction" }).format(countries)
@@ -164,8 +174,42 @@ const contact = en
           )}
         </p>
         {item.link && (
-          <a class="text-link" href={item.link.href} hreflang={language}
+          <a class="text-link" href={item.link.href} hreflang={item.link.hreflang ?? language}
             >{item.link.text}</a
+          >
+        )}
+      </li>
+    ))}
+    {stances.map((item) => (
+      <li id={item.anchor} class="front-case front-position">
+        <h3>
+          <span class="front-code" aria-hidden="true">{item.code}</span>
+          {item.country}
+        </h3>
+        <p class="front-meta">
+          {item.date},{" "}
+          {item.forumHref ? (
+            <a href={item.forumHref} hreflang="de">{item.forum}</a>
+          ) : (
+            item.forum
+          )}
+        </p>
+        <p>
+          {item.text.map((segment) =>
+            typeof segment === "string" ? (
+              segment
+            ) : (
+              <a href={segment.href} hreflang={segment.hreflang}
+                >{segment.text}</a
+              >
+            ),
+          )}
+        </p>
+        {item.link && (
+          <a
+            class="text-link"
+            href={item.link.href}
+            hreflang={item.link.hreflang ?? language}>{item.link.text}</a
           >
         )}
       </li>
@@ -430,6 +474,14 @@ const contact = en
     letter-spacing: 0.04em;
   }
 
+  /* Eine Position ohne Verfahren: das Kürzel nur umrandet, nicht rot wie
+     die Länder auf der Karte. */
+  .front-position .front-code {
+    background: transparent;
+    color: var(--ink-2);
+    box-shadow: inset 0 0 0 1px var(--ink-3);
+  }
+
   .front-cases p {
     color: var(--ink-2);
     text-wrap: pretty;
@@ -439,6 +491,10 @@ const contact = en
     margin-block: var(--space-3xs) var(--space-xs);
     color: var(--ink-3);
     font-size: var(--type-meta);
+  }
+
+  .front-meta a {
+    color: inherit;
   }
 
   .front-case p:last-of-type {
