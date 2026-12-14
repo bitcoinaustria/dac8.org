@@ -296,6 +296,22 @@
     ]
   },
   {
+    "date": "2017-09-14",
+    "year": 2017,
+    "city": "Serik",
+    "country": "Turkey",
+    "countryCode": "TR",
+    "lat": 36.92,
+    "lng": 31.1,
+    "headline": "Turkey's first \"bitcoin murder\": five men lured a 22-year-old bitcoin holder to an isolated spot, killed him by neck compression and tried to transfer his bitcoin; four suspects were sentenced to life.",
+    "reports": [
+      {
+        "url": "https://www.cnnturk.com/turkiye/kayitlara-gecen-ilk-bitcoin-cinayeti-saniklarina-ceza-yagdi-933962",
+        "archive": "http://web.archive.org/web/20261127194938/https://www.hurriyetdailynews.com/family-seeks-bitcoins-of-man-who-was-killed-for-virtual-currency-in-turkeys-antalya-124778"
+      }
+    ]
+  },
+  {
     "date": "2017-10-01",
     "year": 2017,
     "city": "Toulouse",
@@ -2086,6 +2102,22 @@
   {
     "date": "2020-12-01",
     "year": 2020,
+    "city": "Moscow",
+    "country": "Russia",
+    "countryCode": "RU",
+    "lat": 55.76,
+    "lng": 37.62,
+    "headline": "Five or six masked men walked into a Moscow café as a businessman was closing a deal to buy cryptocurrency, threatened him with a pistol and fled with his backpack containing RUB 15 million in cash.",
+    "reports": [
+      {
+        "url": "https://tass.ru/proisshestviya/10304477",
+        "archive": null
+      }
+    ]
+  },
+  {
+    "date": "2020-12-01",
+    "year": 2020,
     "city": "دبي",
     "country": "الإمارات العربية المتحدة",
     "countryCode": "AE",
@@ -2432,6 +2464,22 @@
       {
         "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2022:1074",
         "archive": "https://web.archive.org/web/20251212024210/https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2022:1074"
+      }
+    ]
+  },
+  {
+    "date": "2021-04-01",
+    "year": 2021,
+    "city": "Kyiv",
+    "country": "Ukraine",
+    "countryCode": "UA",
+    "lat": 50.45,
+    "lng": 30.52,
+    "headline": "Two men kidnapped a Kyiv electronic-money exchanger, held him in a rented house in Kyiv Oblast and, under threat of violence, gained access to his wallets and seized cryptocurrency worth about USD 2.5 million; both were arrested.",
+    "reports": [
+      {
+        "url": "https://glavcom.ua/kyiv/news/pravoohoronci-zatrimali-v-borispoli-rozshukuvanogo-za-vikradennya-lyudini-i-grabizh-794305.html",
+        "archive": "http://web.archive.org/web/20250526141344/https://mvs.gov.ua/en/press-center/news/nacpoliciya-zatrimala-colovika-za-pidozroyu-u-vikradenni-lyudini-ta-zavolodinni-kriptovalyutoyu-na-25-mln-dol-ssa"
       }
     ]
   },
@@ -4328,6 +4376,22 @@
     ]
   },
   {
+    "date": "2022-06-06",
+    "year": 2022,
+    "city": "Metn Expressway",
+    "country": "Lebanon",
+    "countryCode": "LB",
+    "lat": 33.88,
+    "lng": 35.6,
+    "headline": "A man was robbed at gunpoint of USD 170,000 in cash and his phone by a gang who lured him with a fake offer to sell digital currency; all identified members were arrested in July 2022.",
+    "reports": [
+      {
+        "url": "https://www.sawtbeirut.com/lebanon-news/%D8%B9%D8%B5%D8%A7%D8%A8%D8%A9-%D9%82%D8%A7%D9%85%D8%AA-%D8%A8%D8%B3%D9%84%D8%A8-%D9%85%D8%A8%D9%84%D8%BA-170-%D8%A3%D9%84%D9%81-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A/",
+        "archive": "http://web.archive.org/web/20220809084227/https://www.lbcgroup.tv/news/lebanon-security/656728/%D8%A8%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D9%85%D8%AA%D8%B2%D8%A7%D9%85%D9%86%D8%A9-%D8%AF%D9%82%D9%8A%D9%82%D8%A9-%D8%B4%D8%B9%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%AA%D9%88%D9%82%D9%81-%D8%AC%D9%85%D9%8A%D8%B9-%D8%A3%D9%81%D8%B1%D8%A7/ar"
+      }
+    ]
+  },
+  {
     "date": "2022-06-01",
     "year": 2022,
     "city": "Osaka",
@@ -4388,6 +4452,22 @@
       {
         "url": "https://indiankanoon.org/doc/5500434/",
         "archive": "https://web.archive.org/web/20261014214833/https://indiankanoon.org/doc/5500434/"
+      }
+    ]
+  },
+  {
+    "date": "2022-07-01",
+    "year": 2022,
+    "city": "Stavropol",
+    "country": "Russia",
+    "countryCode": "RU",
+    "lat": 45.04,
+    "lng": 41.97,
+    "headline": "Four masked men abducted an entrepreneur outside a Stavropol restaurant and held him in a forest, demanding RUB 30 million (reduced to RUB 7 million, including a bitcoin payment) for his release; the kidnappers were convicted.",
+    "reports": [
+      {
+        "url": "https://sudact.ru/regular/doc/qLX1Sy9wdzow/",
+        "archive": "http://web.archive.org/web/20250912041415/https://news.1777.ru/104633-v-stavropole-osudili-pohititeley-biznesmena"
       }
     ]
   },
@@ -5052,6 +5132,22 @@
     ]
   },
   {
+    "date": "2022-12-25",
+    "year": 2022,
+    "city": "Poltava",
+    "country": "Ukraine",
+    "countryCode": "UA",
+    "lat": 49.59,
+    "lng": 34.55,
+    "headline": "Two masked men posing as couriers forced their way into the flat of an 18-year-old in central Poltava, beat him and threatened him with a knife to force the transfer of about USD 44,000 in cryptocurrency.",
+    "reports": [
+      {
+        "url": "https://poltava.today/zatrymannya-pidozryuvanogo-rozboyi-andrian-nemeshkalo/",
+        "archive": "http://web.archive.org/web/20261204024443/https://poltava.to/news/85108/"
+      }
+    ]
+  },
+  {
     "date": "2022-12-26",
     "year": 2022,
     "city": "新北市",
@@ -5207,6 +5303,22 @@
     "reports": [
       {
         "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2023:5207",
+        "archive": null
+      }
+    ]
+  },
+  {
+    "date": "2023-01-13",
+    "year": 2023,
+    "city": "Menemen",
+    "country": "Turkey",
+    "countryCode": "TR",
+    "lat": 38.61,
+    "lng": 27.07,
+    "headline": "A private seller of a Bitmain L7 mining machine, lured to a flat in Menemen (Izmir) by a man who agreed to buy it, was robbed of the machine and forced to make a crypto transfer; police recovered the machine.",
+    "reports": [
+      {
+        "url": "https://mevzuat.adalet.gov.tr/ictihat/1028027200",
         "archive": null
       }
     ]
@@ -5432,6 +5544,22 @@
       {
         "url": "https://www.indiatimes.com/news/india/noida-couple-stage-robbery-in-their-home-to-get-friends-crypto-investment-worth-crores-arrested/articleshow/127031227.html",
         "archive": "https://archive.is/iJ7td"
+      }
+    ]
+  },
+  {
+    "date": "2023-03-21",
+    "year": 2023,
+    "city": "Higashi-Ikebukuro",
+    "country": "Japan",
+    "countryCode": "JP",
+    "lat": 35.73,
+    "lng": 139.72,
+    "headline": "Five men posing as gas inspectors bound and beat a Chinese executive and a woman to force them to reveal passwords to ~JPY 200 million in crypto; the executive was injured, one attacker died, and the man who ordered the attack was later sentenced.",
+    "reports": [
+      {
+        "url": "https://bunshun.jp/articles/-/66458",
+        "archive": "http://web.archive.org/web/20260921232727/https://www.bengo4.com/c_18/n_19589/"
       }
     ]
   },
@@ -6108,6 +6236,22 @@
     ]
   },
   {
+    "date": "2023-10-01",
+    "year": 2023,
+    "city": "Alanya",
+    "country": "Turkey",
+    "countryCode": "TR",
+    "lat": 36.54,
+    "lng": 31.99,
+    "headline": "Four foreigners forced a tourist travelling with crypto-exchange friends into a car at gunpoint and extorted USD 15,000 in crypto; three suspects were arrested in Mahmutlar with firearms and three \"physical bitcoins\".",
+    "reports": [
+      {
+        "url": "https://www.iha.com.tr/antalya-haberleri/alanyada-kripto-para-gaspi-iddiasina-3-gozalti-39422719",
+        "archive": "http://web.archive.org/web/20231028202416/https://www.ntv.com.tr/turkiye/alanyada-silah-zoruyla-kripto-para-hirsizligi,kJoJGdQee0aFicDtvPsPIA"
+      }
+    ]
+  },
+  {
     "date": "2023-10-26",
     "year": 2023,
     "city": "Paraná",
@@ -6456,6 +6600,22 @@
       {
         "url": "https://www.gandul.ro/actualitate/barbatii-furat-bancomat-bitcoin-restaurant-capitala-prinsi-20157421",
         "archive": "https://web.archive.org/web/20250912190521/https://www.gandul.ro/actualitate/barbatii-furat-bancomat-bitcoin-restaurant-capitala-prinsi-20157421"
+      }
+    ]
+  },
+  {
+    "date": "2024-01-20",
+    "year": 2024,
+    "city": "Moscow",
+    "country": "Russia",
+    "countryCode": "RU",
+    "lat": 55.76,
+    "lng": 37.62,
+    "headline": "Two men burst into the Moscow apartment of the founder of a financial company during the night, beat him and, threatening him with a pistol, forced him to transfer cryptocurrency worth USD 46,000 and stole a Rolex watch.",
+    "reports": [
+      {
+        "url": "https://forklog.com/en/crypto-investor-attacked-in-moscow-reports-say/",
+        "archive": "http://web.archive.org/web/20260514075123/https://forklog.com/news/smi-soobshhili-o-napadenii-na-kriptoinvestora-v-moskve"
       }
     ]
   },
@@ -7004,6 +7164,22 @@
     ]
   },
   {
+    "date": "2024-05-29",
+    "year": 2024,
+    "city": "Tiel",
+    "country": "Netherlands",
+    "countryCode": "NL",
+    "lat": 51.89,
+    "lng": 5.43,
+    "headline": "A young man from Tiel and his family were threatened and extorted, and an attempt was made to kidnap his uncle, after he was accused of stealing about USD 940,000 in cryptocurrency through a phishing service.",
+    "reports": [
+      {
+        "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-gelderland/nieuws/2024/07/gemeente-mag-woning-in-tiel-tijdelijk-sluiten",
+        "archive": "http://web.archive.org/web/20260508145317/https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2025:6944"
+      }
+    ]
+  },
+  {
     "date": "2024-06-01",
     "year": 2024,
     "city": "Berlin",
@@ -7100,6 +7276,22 @@
     ]
   },
   {
+    "date": "2024-06-20",
+    "year": 2024,
+    "city": "Furn el-Chebbak",
+    "country": "Lebanon",
+    "countryCode": "LB",
+    "lat": 33.87,
+    "lng": 35.53,
+    "headline": "Police foiled an armed robbery of a buyer lured by the promise of buying a digital currency; the attacker pepper-sprayed the victim and confessed to other similar robberies.",
+    "reports": [
+      {
+        "url": "https://www.lebanondebate.com/article/654589",
+        "archive": "http://web.archive.org/web/20240702172238/https://www.annahar.com/arabic/section/77-%D9%85%D8%AC%D8%AA%D9%85%D8%B9/326638/%D9%81%D9%8A--%D9%81%D8%B1%D9%86-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D9%83-%D8%AD%D8%A7%D9%88%D9%84-%D8%B3%D9%84%D8%A8%D9%87-2000-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D9%85%D8%A7%D8%AF%D8%A9-%D8%B1%D8%B0%D8%A7%D8%B0-%D8%A7%D9%84%D9%81%D9%84%D9%81%D9%84"
+      }
+    ]
+  },
+  {
     "date": "2024-06-21",
     "year": 2024,
     "city": "Montreal",
@@ -7144,6 +7336,22 @@
       {
         "url": "https://www.abc.com.py/este/2024/06/24/asaltan-granja-de-criptomineria-y-roban-150-maquinas/",
         "archive": "https://archive.is/HiDBM"
+      }
+    ]
+  },
+  {
+    "date": "2024-06-26",
+    "year": 2024,
+    "city": "Tashkent",
+    "country": "Uzbekistan",
+    "countryCode": "UZ",
+    "lat": 41.3,
+    "lng": 69.24,
+    "headline": "Plain-clothes Tashkent police officers seized a programmer having lunch at a café and, with an acquaintance, extorted the equivalent of about USD 233,000 in USDT; eight officers were later convicted.",
+    "reports": [
+      {
+        "url": "https://kun.uz/ru/69104556",
+        "archive": "http://web.archive.org/web/20251120135413/https://kun.uz/en/news/2025/11/20/eight-tashkent-police-operatives-convicted-of-extorting-233000-in-cryptocurrency-from-citizen"
       }
     ]
   },
@@ -7804,6 +8012,22 @@
       {
         "url": "https://www.yahoo.com/news/las-vegas-sex-worker-accused-213917372.html?guccounter=2",
         "archive": "https://archive.is/jXCz4"
+      }
+    ]
+  },
+  {
+    "date": "2024-12-01",
+    "year": 2024,
+    "city": "Ryazan",
+    "country": "Russia",
+    "countryCode": "RU",
+    "lat": 54.63,
+    "lng": 39.69,
+    "headline": "Two men who learned that a 27-year-old Ryazan crypto blogger held bitcoin followed him for months, then attacked him in his stairwell with a knife and a stun gun and forced him to transfer cryptocurrency worth about RUB 13.2 million.",
+    "reports": [
+      {
+        "url": "https://www.province.ru/news/4427722-meshcherskaya-storona-reg62-u-odnogo-iz-nih-byl-noj-u-drugogo--elektroshoker/",
+        "archive": "http://web.archive.org/web/20260104212701/https://www.rbc.ru/crypto/news/6915d0759a79470bc3a0ca1f"
       }
     ]
   },
@@ -8936,6 +9160,22 @@
     ]
   },
   {
+    "date": "2025-04-08",
+    "year": 2025,
+    "city": "Antelias",
+    "country": "Lebanon",
+    "countryCode": "LB",
+    "lat": 33.92,
+    "lng": 35.59,
+    "headline": "Three men robbed at gunpoint a man lured by a fake offer to sell digital currency, taking USD 350,000 in cash; two suspects and the broker who lured the victims were arrested in April 2025.",
+    "reports": [
+      {
+        "url": "https://janoubia.com/2025/04/27/%D9%82%D9%88%D9%89-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%AA%D9%88%D9%82%D9%8A%D9%81-%D8%B9%D8%B5%D8%A7%D8%A8%D8%A9-%D9%86%D9%81%D8%B0%D8%AA-%D8%B9%D9%85%D9%84%D9%8A%D9%91%D8%A7%D8%AA-%D8%B3%D9%84%D8%A8/",
+        "archive": "http://web.archive.org/web/20251107163441/https://www.annahar.com/lebanon/society/211699/%D9%81%D9%8A-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%AE%D8%A7%D8%B7%D9%81%D8%A9-%D8%AA%D9%88%D9%82%D9%8A%D9%81-%D8%B9%D8%B5%D8%A7%D8%A8%D8%A9-%D8%B3%D8%B1%D9%82%D8%AA-350-%D8%A3%D9%84%D9%81-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%86-%D9%85%D9%88%D8%A7%D8%B7%D9%86-%D9%81%D9%8A-%D8%A3%D9%86%D8%B7%D9%84%D9%8A%D8%A7%D8%B3"
+      }
+    ]
+  },
+  {
     "date": "2025-04-12",
     "year": 2025,
     "city": "臺北市",
@@ -9802,6 +10042,22 @@
   {
     "date": "2025-08-13",
     "year": 2025,
+    "city": "Changhua County",
+    "country": "Taiwan",
+    "countryCode": "TW",
+    "lat": 24.08,
+    "lng": 120.54,
+    "headline": "During an arranged cash-for-crypto exchange in a claw-machine shop in Changhua County, a USDT buyer and the broker were ambushed; the attackers pepper-sprayed the broker and snatched TWD 950,000 in cash.",
+    "reports": [
+      {
+        "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=CHDM%2c115%2c%e8%a8%b4%e7%b7%9d%2c70%2c20261127%2c1&ot=in",
+        "archive": "http://web.archive.org/web/20261204144959/https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=CHDM%2c114%2c%e8%a8%b4%2c2071%2c20260114%2c1&ot=in"
+      }
+    ]
+  },
+  {
+    "date": "2025-08-13",
+    "year": 2025,
     "city": "Rio de Janeiro",
     "country": "Brasil",
     "countryCode": "BR",
@@ -9828,6 +10084,22 @@
       {
         "url": "https://mvdmedia.ru/news/operativnye-novosti/okhrannik-kriptoobmennika-v-peterburge-zaderzhan-politsiey-za-razboy-s-ushcherbom-11-millionov-ruble/",
         "archive": "https://archive.is/dJRhO"
+      }
+    ]
+  },
+  {
+    "date": "2025-08-17",
+    "year": 2025,
+    "city": "Torrellano",
+    "country": "Spain",
+    "countryCode": "ES",
+    "lat": 38.29,
+    "lng": -0.59,
+    "headline": "A 50-year-old Israeli crypto investor lured to Spain on the pretext of a romantic meeting was kidnapped in Torrellano (Elche, Alicante) and forced to transfer about EUR 920,000 in cryptocurrency; arrests followed.",
+    "reports": [
+      {
+        "url": "https://www.informacion.es/sucesos/sucesos-en-alicante/2026/11/30/viaja-israel-alicante-cita-romantica-136890696.html",
+        "archive": null
       }
     ]
   },
@@ -10004,6 +10276,22 @@
       {
         "url": "https://www.ynet.co.il/news/article/syf4n9xpxg",
         "archive": "https://archive.is/dTgTi"
+      }
+    ]
+  },
+  {
+    "date": "2025-09-15",
+    "year": 2025,
+    "city": "Lisbon",
+    "country": "Portugal",
+    "countryCode": "PT",
+    "lat": 38.72,
+    "lng": -9.14,
+    "headline": "Mikhail Gordeev, a 32-year-old Russian designer who managed cryptocurrency wallets in Lisbon, was lured to a meeting and kidnapped; he disappeared and five suspects were later detained.",
+    "reports": [
+      {
+        "url": "https://www.jn.pt/justica/artigo/rapto-em-lisboa-por-negocio-de-criptoativos-leva-a-detencao-de-cinco-suspeitos/18152594",
+        "archive": "http://web.archive.org/web/20261202084801/https://sapo.pt/artigo/pj-deteve-suspeitos-de-raptar-e-matar-designer-russo-desaparecido-desde-2025-6b085b1d51c078463f508095"
       }
     ]
   },
@@ -10684,6 +10972,22 @@
       {
         "url": "https://www.monitor.co.ug/uganda/news/national/gold-scam-fraudsters-turn-violent-5504556",
         "archive": "https://web.archive.org/web/20260729114053/https://www.monitor.co.ug/uganda/news/national/gold-scam-fraudsters-turn-violent-5504556"
+      }
+    ]
+  },
+  {
+    "date": "2025-12-08",
+    "year": 2025,
+    "city": "Ängelholm",
+    "country": "Sweden",
+    "countryCode": "SE",
+    "lat": 56.24,
+    "lng": 12.86,
+    "headline": "Two armed men forced their way into a home in Ängelholm, overpowered an 80-year-old man and his adult son and extorted about SEK 200,000 in cryptocurrency.",
+    "reports": [
+      {
+        "url": "https://www.hd.se/angelholm/far-och-son-handfangslade-av-kryptoranare/",
+        "archive": "http://web.archive.org/web/20260720144001/https://www.hd.se/angelholm/fangelse-for-kryptoranare-som-slog-till-i-angelholm/"
       }
     ]
   },
@@ -11996,6 +12300,38 @@
       {
         "url": "https://france3-regions.franceinfo.fr/grand-est/bas-rhin/strasbourg-0/cryptomonnaie-deux-hommes-interpelles-pour-enlevement-et-sequestration-d-une-jeune-femme-a-strasbourg-3349945.html",
         "archive": "https://archive.is/Garxo"
+      }
+    ]
+  },
+  {
+    "date": "2026-03-31",
+    "year": 2026,
+    "city": "Sloane Square",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "lat": 51.49,
+    "lng": -0.16,
+    "headline": "Three balaclava-clad men forced their way into a businessman's flat, beat and bound him, and transferred ~USD 1.3 million in PAXG from his Coinbase account; one attacker pleaded guilty in 2026.",
+    "reports": [
+      {
+        "url": "https://www.dailymail.co.uk/news/article-16315093/Wealthy-businessman-cryptocurrency-raid-court.html",
+        "archive": "http://web.archive.org/web/20261109215650/https://courtnewsuk.co.uk/sloane-square-raiders-stole-1m-in-crypto-currency/"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-01",
+    "year": 2026,
+    "city": "Sandefjord",
+    "country": "Norway",
+    "countryCode": "NO",
+    "lat": 59.13,
+    "lng": 10.22,
+    "headline": "Four people from Sweden wearing rain gear and face coverings forced their way into a man's home in Sandefjord, beat him and tied him up while demanding cryptocurrency; nothing was obtained.",
+    "reports": [
+      {
+        "url": "https://www.tv2.no/nyheter/fire-svensker-tiltalt-truet-med-a-kutte-av-finger/19377420/",
+        "archive": "http://web.archive.org/web/20261101103053/https://www.nrk.no/vestfoldogtelemark/fire-svensker-tiltalt-for-grovt-ran-i-sandefjord-1.18069544"
       }
     ]
   },
@@ -13360,6 +13696,38 @@
     ]
   },
   {
+    "date": "2026-10-26",
+    "year": 2026,
+    "city": "Saint Petersburg",
+    "country": "Russia",
+    "countryCode": "RU",
+    "lat": 59.94,
+    "lng": 30.32,
+    "headline": "Two men lured a crypto holder to a flat, drugged and tortured him with a hot iron and a cleaver to obtain access to his wallets, stealing at least RUB 82.6 million; a suspect was arrested in November 2026.",
+    "reports": [
+      {
+        "url": "https://www.dp.ru/a/2026/11/20/sud-v-peterburge-otpravil",
+        "archive": "http://web.archive.org/web/20261127202425/https://www.dp.ru/a/2026/11/20/sud-v-peterburge-otpravil"
+      }
+    ]
+  },
+  {
+    "date": "2026-10-30",
+    "year": 2026,
+    "city": "Budva",
+    "country": "Montenegro",
+    "countryCode": "ME",
+    "lat": 42.28,
+    "lng": 18.84,
+    "headline": "A Ukrainian man was robbed at gunpoint of EUR 18,800 during an arranged crypto-for-cash exchange; two 19-year-olds were arrested in Mojkovac in November 2026.",
+    "reports": [
+      {
+        "url": "https://www.cdm.me/hronika/uhapseni-niksicani-osumnjiceni-da-su-drzavljaninu-ukrajine-htjeli-da-prodaju-kriptovalute-pa-mu-ukrali-skoro-19-000-eura/",
+        "archive": "http://web.archive.org/web/20261109145754/https://www.vijesti.me/vijesti/crna-hronika/834351/uhapseni-niksicani-osumnjiceni-da-su-drzavljaninu-ukrajine-uz-prijetnju-vatrenim-oruzjem-i-nozem-ukrali-18800-eura"
+      }
+    ]
+  },
+  {
     "date": "2026-10-31",
     "year": 2026,
     "city": "La Roche-sur-Yon",
@@ -13392,6 +13760,22 @@
     ]
   },
   {
+    "date": "2026-11-12",
+    "year": 2026,
+    "city": "Glendale",
+    "country": "United States",
+    "countryCode": "US",
+    "lat": 34.14,
+    "lng": -118.26,
+    "headline": "A Glendale man who ran a cash-for-cryptocurrency business was kidnapped by a former customer and accomplices, who forced him to transfer 59,059 USDT and took about USD 50,000 in cash; four UK nationals were charged.",
+    "reports": [
+      {
+        "url": "https://outlooknewspapers.com/glendalenewspress/news/british-nationals-charged-with-alleged-kidnapping-of-glendale-businessman/article_b441b1cd-13e4-44b7-a967-be87c43ad004.html",
+        "archive": "http://web.archive.org/web/20261207110817/https://www.justice.gov/usao-cdca/pr/four-uk-nationals-charged-8-count-indictment-violently-kidnapping-robbing-glendale"
+      }
+    ]
+  },
+  {
     "date": "2026-11-18",
     "year": 2026,
     "city": "Tenhult",
@@ -13404,6 +13788,86 @@
       {
         "url": "https://polisen.se/aktuellt/handelser/2026/november/18/18-november-07.37-sammanfattning-natt-jonkopings-lan/",
         "archive": "http://web.archive.org/web/20261118065506/https://polisen.se/aktuellt/handelser/2026/november/18/18-november-07.37-sammanfattning-natt-jonkopings-lan/"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-26",
+    "year": 2026,
+    "city": "Dalin",
+    "country": "Taiwan",
+    "countryCode": "TW",
+    "lat": 23.6,
+    "lng": 120.47,
+    "headline": "A 35-year-old USDT buyer, surnamed Hsiao, was ambushed near Dalin railway station in Chiayi County during an arranged cash exchange and robbed of TWD 2,920,000, which was recovered on the spot.",
+    "reports": [
+      {
+        "url": "https://udn.com/news/story/7320/9924375",
+        "archive": "http://web.archive.org/web/20261208160524/https://news.ltn.com.tw/news/society/breakingnews/5665196"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-27",
+    "year": 2026,
+    "city": "Moirax",
+    "country": "France",
+    "countryCode": "FR",
+    "lat": 44.15,
+    "lng": 0.62,
+    "headline": "A cryptocurrency specialist was abducted outside his parents' home. €10,000 in crypto was stolen.",
+    "reports": [
+      {
+        "url": "https://www.sudouest.fr/faits-divers/info-sud-ouest-10-000-euros-derobes-un-homme-specialiste-des-cryptomonnaies-enleve-devant-chez-lui-en-pleine-nuit-pres-d-agen-31693414.php",
+        "archive": "https://archive.is/5qio6"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "year": 2026,
+    "city": "San Andrés",
+    "country": "Belize",
+    "countryCode": "BZ",
+    "lat": 18.39,
+    "lng": -88.41,
+    "headline": "Giann Lima, 21, rode to San Andres village in Corozal District for a cryptocurrency exchange arranged with an acquaintance and was kidnapped and robbed; four people were charged.",
+    "reports": [
+      {
+        "url": "https://www.greaterbelize.com/lured-for-crypto-exchange-victim-kidnapped-and-robbed/",
+        "archive": "http://web.archive.org/web/20261209192207/https://lovefm.com/four-charged-with-kidnapping-following-alleged-cryptocurrency-deal-turned-robbery/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "year": 2026,
+    "city": "Rosny-sous-Bois",
+    "country": "France",
+    "countryCode": "FR",
+    "lat": 48.87,
+    "lng": 2.49,
+    "headline": "A young man was held captive by two men, who beat and threatened him, and demanded €10,000 in cryptocurrency.",
+    "reports": [
+      {
+        "url": "https://www.leparisien.fr/faits-divers/un-jeune-homme-enleve-dans-un-centre-commercial-dile-de-france-et-sequestre-pour-une-rancon-en-cryptomonnaie-03-12-2026-NVIYW4S4DFHM3BIMXDH474DDWM.php",
+        "archive": "https://archive.is/Vdnnl"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "year": 2026,
+    "city": "Ulsan",
+    "country": "South Korea",
+    "countryCode": "KR",
+    "lat": 35.54,
+    "lng": 129.31,
+    "headline": "A man in his thirties who came to Ulsan to buy cryptocurrency over the counter for cash was robbed of KRW 400,000,000 by four men he met for the trade; police seized KRW 200,000,000.",
+    "reports": [
+      {
+        "url": "https://www.busan.com/view/busan/view.php?code=2026120717120345794",
+        "archive": "http://web.archive.org/web/20261208033543/https://www.fnnews.com/news/202612071648361795"
       }
     ]
   }
